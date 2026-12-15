@@ -44,8 +44,9 @@ Need something Flutter doesn’t ship? Through [Flutter Bounty Hunters](https://
 
 **[Frontier Engineering](https://www.youtube.com/@FrontierEngineeringAI)**
 <!-- FRONTIER-ENGINEERING:START -->
-- [How to SURVIVE the AI era!! Matt & Cillian react](https://www.youtube.com/watch?v=YPl_DJ6IUxE)
-- [All code is slop without a Software Factory? Matt & Cillian react](https://www.youtube.com/watch?v=BqzOldj3j-c)
+- [How to SURVIVE the AI era!! Matt &amp; Cillian react | Frontier Engineering](https://www.youtube.com/watch?v=YPl_DJ6IUxE)
+- [All code is slop without a Software Factory? Matt &amp; Cillian react | Frontier Engineering](https://www.youtube.com/watch?v=BqzOldj3j-c)
+- [Frontier Engineering Live Stream](https://www.youtube.com/watch?v=wIKR0EpxS70)
 <!-- FRONTIER-ENGINEERING:END -->
 
 ---
