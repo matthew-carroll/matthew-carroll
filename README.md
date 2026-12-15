@@ -1,48 +1,57 @@
-### Hi, I'm Matt. I'm a Flutter educator, corporate trainer, and independent app developer.
+### Matt Carroll
 
-I used to be a developer on the Flutter team at Google. These days I'm focused on helping the world adopt Flutter.
+Former engineer on the **Flutter** and **Nest** teams at Google. I lead [Flutter Bounty Hunters](https://flutterbountyhunters.com), building and maintaining open-source Flutter and Dart infrastructure—including [Super Editor](https://github.com/Flutter-Bounty-Hunters/super_editor).
 
-I produce free videos and blog posts, as well as premium videos and courses. I also build open source software with Dart and Flutter. Check it out for yourself!
-
----
-
-**Watch, Like, Share, Subscribe, Follow**
-
-[<img align="left" alt="Super Declarative! | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="Super Declarative! | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="Super Declarative! | Blog" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg" />][blog]
-[<img align="left" alt="Super Declarative! | Website" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="Super Declarative! | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-<br>
+[Sponsor on GitHub](https://github.com/sponsors/matthew-carroll) &nbsp;·&nbsp; [Fund OSS](https://flutterbountyhunters.com#WorkWithUs) &nbsp;·&nbsp; [Work with me](https://superdeclarative.com#hireMe) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/matt-carroll-product-engineer) &nbsp;·&nbsp; [X](https://x.com/SuprDeclarative)
 
 ---
 
-### Recent YouTube Videos
-<!-- YOUTUBE:START -->
-- [How to build a Flutter PDF viewer - Flutter Silicon Valley Meetup - April, 2023](https://www.youtube.com/watch?v=M6sbOpf1eFo)
-- [How to build a GMail address field | Flutter Clone Wars](https://www.youtube.com/watch?v=_X9WOy5F1Lo)
-- [Flutter Clone Wars and Flutter Silicon Valley - Q2/Q3 channel update](https://www.youtube.com/watch?v=M-0Nzy5BRTU)
-- [How to build Starbucks rewards stars with Flutter | Flutter Clone Wars](https://www.youtube.com/watch?v=Cdysnf1Lh_I)
-- [How to build a Robinhood crypto neon horizon with Flutter | Flutter Clone Wars](https://www.youtube.com/watch?v=cSi0OJJglqw)
-<!-- YOUTUBE:END -->
+### Sponsors
+
+Every package I publish is free and MIT-licensed. Monthly GitHub Sponsors directly fund ongoing maintenance, Flutter framework bug fixes, and new tools for the ecosystem.
+
+<p align="center">
+  <a href="https://github.com/sponsors/matthew-carroll">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matthew-carroll/matthew-carroll/output/sponsors-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/matthew-carroll/matthew-carroll/output/sponsors-light.svg" />
+      <img alt="GitHub Sponsors" src="https://raw.githubusercontent.com/matthew-carroll/matthew-carroll/output/sponsors-light.svg" />
+    </picture>
+  </a>
+</p>
+
+[Become a sponsor →](https://github.com/sponsors/matthew-carroll)
 
 ---
 
-### Recent Blog Posts
-<!-- BLOG-POST-LIST:START -->
-- [Tailwind CSS comes to Static Shock](https://blog.flutterbountyhunters.com/tailwind-comes-to-static-shock/)
-- [Help me, help Flutter!](https://blog.flutterbountyhunters.com/help-me-help-flutter/)
-- [You can now generate static sites with Dart!](https://blog.flutterbountyhunters.com/you-can-now-generate-static-sites-with-dart/)
-- [What belongs in Flutter?](https://blog.flutterbountyhunters.com/what-belongs-in-flutter/)
-- [Why I&#39;m a Flutter Maximalist](https://blog.flutterbountyhunters.com/why-im-a-flutter-maximalist/)
-<!-- BLOG-POST-LIST:END -->
+### Selected Open Source
+
+- [**Super Editor**](https://github.com/Flutter-Bounty-Hunters/super_editor) — Configurable rich-text, document, team chat, and AI chat editing toolkit for Flutter (`super_text_layout`, `attributed_text`, `super_keyboard`, `super_editor_clipboard`).
+- [**Puck**](https://github.com/Flutter-Bounty-Hunters/puck) — A floating menu for Flutter that drags anywhere, fans out nested levels, and springs to the edge of the screen.
+- [**Follow the Leader**](https://github.com/Flutter-Bounty-Hunters/follow_the_leader) & [**Overlord**](https://github.com/Flutter-Bounty-Hunters/overlord) — Cross-layer anchored overlays, popovers, and widgets that follow content across scrollables.
+- [**Flutter Test Goldens**](https://github.com/Flutter-Bounty-Hunters/flutter_test_goldens), [**Flutter Test Robots**](https://github.com/Flutter-Bounty-Hunters/flutter_test_robots) & [**Golden Runner**](https://github.com/Flutter-Bounty-Hunters/golden_runner) — Multi-viewport golden galleries and timelines, simulated human input, and Dockerized Ubuntu golden test execution.
+
+Need something Flutter doesn’t ship? Through [Flutter Bounty Hunters](https://flutterbountyhunters.com), teams at **Superlist**, **ClickUp**, **Clearful**, **Reflection**, and **Bringing Fire** fund packages, upstream Flutter features, and bug fixes in the open.
 
 ---
 
-<img align="left" alt="Matt's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=matthew-carroll&show_icons=true&hide_border=true">
+### Talks & Videos
 
-[website]: https://superdeclarative.com
-[youtube]: https://youtube.com/superdeclarative
-[twitter]: https://twitter.com/suprdeclarative
-[blog]: http://blog.superdeclarative.com
-[linkedin]: https://www.linkedin.com/company/37550132
+**FlutterCon USA**
+- 2026 — [Render Objects](https://www.youtube.com/watch?v=lx6hLeEKPjc)
+- 2025 — [Desktop Widget Kit](https://www.youtube.com/watch?v=We-7J2TwYF8) &nbsp;·&nbsp; [Flutter's Golden Age](https://www.youtube.com/watch?v=FNfu9l0s-8g)
+- 2024 — [The Art of Testing](https://www.youtube.com/watch?v=iiFs4UfEUys) &nbsp;·&nbsp; [Humble Architecture](https://www.youtube.com/watch?v=zsx0ZV65dL8)
+
+**[Frontier Engineering](https://www.youtube.com/@FrontierEngineeringAI)**
+<!-- FRONTIER-ENGINEERING:START -->
+- [How to SURVIVE the AI era!! Matt & Cillian react](https://www.youtube.com/watch?v=YPl_DJ6IUxE)
+- [All code is slop without a Software Factory? Matt & Cillian react](https://www.youtube.com/watch?v=BqzOldj3j-c)
+<!-- FRONTIER-ENGINEERING:END -->
+
+---
+
+### Work With Me
+
+Nearly a decade building Flutter apps and a decade building Android apps—focused on custom render objects, text layout, and IME integration—alongside AI-assisted feature delivery across iOS, macOS, and web.
+
+I’m open to **Flutter App Developer** and **Product Engineer** roles—remote, part-time or full-time—as well as contract feature work. Get in touch at [superdeclarative.com](https://superdeclarative.com#hireMe) or connect on [LinkedIn](https://www.linkedin.com/in/matt-carroll-product-engineer).

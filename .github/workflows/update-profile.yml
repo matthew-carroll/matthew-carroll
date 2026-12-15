@@ -1,0 +1,47 @@
+name: Update Profile
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sponsorkit:
+    name: Update Sponsors Wall
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate light & dark SponsorKit SVGs
+        run: npx sponsorkit --dir dist
+        env:
+          SPONSORKIT_GITHUB_TOKEN: ${{ secrets.SPONSORKIT_TOKEN }}
+
+      - name: Publish SVGs to orphan output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  frontier-engineering:
+    name: Refresh Frontier Engineering Videos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch latest Frontier Engineering episodes
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          comment_tag_name: 'FRONTIER-ENGINEERING'
+          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC2maC9HYaogAt3VBGnB_-xA'
+          max_post_count: 5
+          commit_message: 'chore: update Frontier Engineering videos'
