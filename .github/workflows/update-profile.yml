@@ -19,6 +19,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Install SponsorKit
+        run: npm install --no-save --no-package-lock sponsorkit
+
       - name: Generate light & dark SponsorKit SVGs
         run: npx sponsorkit --dir dist
         env:
